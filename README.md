@@ -1,4 +1,5 @@
 E-Commerce Sales & Customer Analysis (SQL)
+
 Goal: Answer the questions a business team actually asks: where does revenue come from, which customers matter, and where are we losing money?
 
 Tech: SQL (MySQL / PostgreSQL / SQLite compatible), Python (data generation only)
